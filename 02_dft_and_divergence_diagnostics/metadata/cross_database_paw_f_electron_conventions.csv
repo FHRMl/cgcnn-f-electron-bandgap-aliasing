@@ -1,0 +1,27 @@
+element,atomic_number_z,t1_group,t2_group,mp_paw_label,mp_z_val,mp_f_treatment,mp_f_occupancy,mp_hubbard_u_ev,qmof_paw_title,qmof_z_val,qmof_f_treatment,qmof_f_occupancy,qmof_hubbard_u_ev,qmof_train_n,qmof_val_n,qmof_train_ispin1_n,qmof_train_ispin2_n,qmof_val_ispin1_n,qmof_val_ispin2_n,qmof_nomad_ldau_positive_over_checked,jarvis_paw_label,jarvis_f_treatment,jarvis_f_occupancy,jarvis_hubbard_u_ev,oqmd_paw_label,oqmd_z_val,oqmd_f_treatment,oqmd_f_occupancy,oqmd_hubbard_u_note
+La,57,La=Ce,Distinct,La,11,empty_4f,4f0,0.0,La 06Sep2000,11,empty_4f,4f0,0.0,144,20,132,12,17,3,0/10,La,empty_4f,4f0,0.0,La,11,empty_4f,4f0,0.0
+Ce,58,La=Ce,Ce=Nd=Sm,Ce,12,valence_4f,4f1_or_4f0,0.0,Ce 23Dec2003,12,valence_4f,4f1_or_4f0,0.0,13,3,3,10,1,2,0/16,Ce,valence_4f,4f1_or_4f0,0.0,Ce_3 (archive ce_3),11,frozen_4f,frozen_4f,0.0
+Pr,59,Distinct,Distinct,Pr_3,11,frozen_4f,frozen_4f,0.0,Pr_3 07Sep2000,11,frozen_4f,frozen_4f,0.0,116,15,108,8,14,1,0/10,Pr_3,frozen_4f,frozen_4f,0.0,Pr_3,11,frozen_4f,frozen_4f,0.0
+Nd,60,Distinct,Ce=Nd=Sm,Nd_3,11,frozen_4f,frozen_4f,0.0,Nd_3 06Sep2000,11,frozen_4f,frozen_4f,0.0,166,19,151,15,18,1,0/10,Nd_3,frozen_4f,frozen_4f,0.0,Nd_3,11,frozen_4f,frozen_4f,0.0
+Pm,61,Distinct,Pm=Eu=Tb,Pm_3,11,frozen_4f,frozen_4f,0.0,Pm_3,11,frozen_4f,frozen_4f,0.0,0,0,0,0,0,0,N/A,Pm_3,frozen_4f,frozen_4f,0.0,Pm_3,11,frozen_4f,frozen_4f,0.0
+Sm,62,Sm=Gd,Ce=Nd=Sm,Sm_3,11,frozen_4f,frozen_4f,0.0,Sm_3 07Sep2000,11,frozen_4f,frozen_4f,0.0,161,22,151,10,21,1,0/10,Sm_3,frozen_4f,frozen_4f,0.0,Sm_3,11,frozen_4f,frozen_4f,0.0
+Eu,63,Distinct,Pm=Eu=Tb,Eu,17,valence_4f,4f7_or_4f6,0.0,Eu_3 20Oct2008,9,frozen_4f,frozen_4f,0.0,31,3,31,0,3,0,0/10,Eu,valence_4f,4f7_or_4f6,0.0,Eu_2,8,frozen_4f,frozen_4f,0.0
+Gd,64,Sm=Gd,Gd=Dy=Ho=Er,Gd,18,valence_4f,4f7,0.0,Gd_3 06Sep2000,9,frozen_4f,frozen_4f,0.0,195,23,165,30,22,1,0/10,Gd,valence_4f,4f7,0.0,Gd_3,9,frozen_4f,frozen_4f,0.0
+Tb,65,Distinct,Pm=Eu=Tb,Tb_3,9,frozen_4f,frozen_4f,0.0,Tb_3 06Sep2000,9,frozen_4f,frozen_4f,0.0,212,42,193,19,42,0,0/10,Tb_3,frozen_4f,frozen_4f,0.0,Tb_3,9,frozen_4f,frozen_4f,0.0
+Dy,66,Distinct,Gd=Dy=Ho=Er,Dy_3,9,frozen_4f,frozen_4f,0.0,Dy_3 06Sep2000,9,frozen_4f,frozen_4f,0.0,151,26,135,16,23,3,0/10,Dy_3,frozen_4f,frozen_4f,0.0,Dy_3,9,frozen_4f,frozen_4f,0.0
+Ho,67,Ho=Er,Gd=Dy=Ho=Er,Ho_3,9,frozen_4f,frozen_4f,0.0,Ho_3 06Sep2000,9,frozen_4f,frozen_4f,0.0,83,13,75,8,12,1,0/10,Ho_3,frozen_4f,frozen_4f,0.0,Ho_3,9,frozen_4f,frozen_4f,0.0
+Er,68,Ho=Er,Gd=Dy=Ho=Er,Er_3,9,frozen_4f,frozen_4f,0.0,Er_3 06Sep2000,9,frozen_4f,frozen_4f,0.0,127,13,116,11,12,1,0/10,Er_3,frozen_4f,frozen_4f,0.0,Er_3,9,frozen_4f,frozen_4f,0.0
+Tm,69,Distinct,Distinct,Tm_3,9,frozen_4f,frozen_4f,0.0,Tm_3 20Jan2003,9,frozen_4f,frozen_4f,0.0,25,8,23,2,8,0,0/10,Tm_3,frozen_4f,frozen_4f,0.0,Tm_3,9,frozen_4f,frozen_4f,0.0
+Yb,70,Distinct,Distinct,Yb_2,8,frozen_4f,frozen_4f,0.0,Yb_3 08Jul2013,9,frozen_4f,frozen_4f,0.0,49,10,46,3,10,0,0/10,Yb_2,frozen_4f,frozen_4f,0.0,Yb_2,8,frozen_4f,frozen_4f,0.0
+Lu,71,Distinct,Distinct,Lu_3,9,frozen_4f,frozen_4f,0.0,Lu_3 06Sep2000,9,frozen_4f,frozen_4f,0.0,19,4,16,3,4,0,0/10,Lu_3,frozen_4f,frozen_4f,0.0,Lu_3,9,frozen_4f,frozen_4f,0.0
+Th,90,Th=Np,Th=Pa=Np=Pu,Th,12,valence_5f,5f0,0.0,Th 07Sep2000,12,valence_5f,5f0,0.0,7,1,7,0,1,0,0/8,Th,valence_5f,5f0,0.0,Th,12,valence_5f,5f0,U_eff=4.0_eV_in_oxides
+Pa,91,Distinct,Th=Pa=Np=Pu,Pa,13,valence_5f,5fn,0.0,Pa,13,valence_5f,5fn,0.0,0,0,0,0,0,0,N/A,Pa,valence_5f,5fn,0.0,Pa,13,valence_5f,5fn,0.0
+U,92,Distinct,Distinct,U,14,valence_5f,5fn,0.0,U 06Sep2000,14,valence_5f,5fn,0.0,127,27,116,11,26,1,0/154,U,valence_5f,5fn,0.0,U,14,valence_5f,5fn,U_eff=4.0_eV_in_oxides
+Np,93,Th=Np,Th=Pa=Np=Pu,Np,15,valence_5f,5fn,0.0,Np 06Sep2000,15,valence_5f,5fn,0.0,3,0,0,3,0,0,0/3,Np,valence_5f,5fn,0.0,Np,15,valence_5f,5fn,U_eff=4.0_eV_in_oxides
+Pu,94,Distinct,Th=Pa=Np=Pu,Pu,16,valence_5f,5fn,0.0,Pu 06Sep2000,16,valence_5f,5fn,0.0,3,0,0,3,0,0,0/0,Pu,valence_5f,5fn,0.0,Pu,16,valence_5f,5fn,U_eff=4.0_eV_in_oxides
+Am,95,Am=Cm,Am=Cm=Bk=Cf=Es=Fm=Md=No,absent_in_mp_gap_v0.1,,absent,5fn,,absent_in_qmof_dev,,absent,5fn,,0,0,0,0,0,0,N/A,absent_in_jarvis_v9,absent,5fn,,absent_in_oqmd_2021,,absent,5fn,
+Cm,96,Am=Cm,Am=Cm=Bk=Cf=Es=Fm=Md=No,absent_in_mp_gap_v0.1,,absent,5fn,,absent_in_qmof_dev,,absent,5fn,,0,0,0,0,0,0,N/A,absent_in_jarvis_v9,absent,5fn,,absent_in_oqmd_2021,,absent,5fn,
+Bk,97,Bk=Cf=Es=Fm,Am=Cm=Bk=Cf=Es=Fm=Md=No,absent_in_mp_gap_v0.1,,absent,5fn,,absent_in_qmof_dev,,absent,5fn,,0,0,0,0,0,0,N/A,absent_in_jarvis_v9,absent,5fn,,absent_in_oqmd_2021,,absent,5fn,
+Cf,98,Bk=Cf=Es=Fm,Am=Cm=Bk=Cf=Es=Fm=Md=No,absent_in_mp_gap_v0.1,,absent,5fn,,absent_in_qmof_dev,,absent,5fn,,0,0,0,0,0,0,N/A,absent_in_jarvis_v9,absent,5fn,,absent_in_oqmd_2021,,absent,5fn,
+Es,99,Bk=Cf=Es=Fm,Am=Cm=Bk=Cf=Es=Fm=Md=No,absent_in_mp_gap_v0.1,,absent,5fn,,absent_in_qmof_dev,,absent,5fn,,0,0,0,0,0,0,N/A,absent_in_jarvis_v9,absent,5fn,,absent_in_oqmd_2021,,absent,5fn,
+Fm,100,Bk=Cf=Es=Fm,Am=Cm=Bk=Cf=Es=Fm=Md=No,absent_in_mp_gap_v0.1,,absent,5fn,,absent_in_qmof_dev,,absent,5fn,,0,0,0,0,0,0,N/A,absent_in_jarvis_v9,absent,5fn,,absent_in_oqmd_2021,,absent,5fn,

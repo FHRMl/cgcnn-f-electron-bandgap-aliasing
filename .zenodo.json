@@ -1,0 +1,42 @@
+{
+  "title": "Code Repository for: When Degenerate Atomic Features Meet Divergent DFT Treatment of f Electrons: Hidden Band-Gap Errors in Crystal Graph Neural Networks",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "publication_date": "2026-12-17",
+  "description": "Standalone reproduction and diagnostic software repository for 'When Degenerate Atomic Features Meet Divergent DFT Treatment of f Electrons: Hidden Band-Gap Errors in Crystal Graph Neural Networks' (Journal of Chemical Information and Modeling). Includes (1) atomic feature-table degeneracy screening and verified T1/T2/T3/B1/B2 JSON tables, (2) VASP PAW f-electron convention diagnostics, three-layer Wasserstein/bootstrap band-gap divergence engine, and Ce(III)/Ce(IV) oxidation-state scripts, (3) minimally patched txie-93/cgcnn training drivers and JARVIS-DFT ALIGNN evaluation driver, and (4) complete analysis, 10,000-cluster bootstrap, figure-rendering, and table-generation scripts reproducing Main Figures 1-5, TOC graphic, Main Tables 1-3, SI Figure S1, and SI Tables S1-S11b from the companion CC-BY-4.0 Zenodo data archive.",
+  "creators": [
+    {
+      "name": "Yuan, Yi",
+      "orcid": "0009-0006-2004-6454",
+      "affiliation": "State Key Laboratory of Coordination Chemistry, School of Chemistry, Nanjing University, Nanjing 210023, P. R. China"
+    },
+    {
+      "name": "Luo, Wen-Lin",
+      "orcid": "0009-0004-1980-3142",
+      "affiliation": "State Key Laboratory of Coordination Chemistry, School of Chemistry, Nanjing University, Nanjing 210023, P. R. China"
+    },
+    {
+      "name": "Li, Cheng-Hui",
+      "orcid": "0000-0001-8982-5938",
+      "affiliation": "State Key Laboratory of Coordination Chemistry, School of Chemistry, Nanjing University, Nanjing 210023, P. R. China"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25296949",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    }
+  ],
+  "keywords": [
+    "graph neural networks",
+    "element-level atomic features",
+    "DFT conventions",
+    "pseudopotentials",
+    "band gap",
+    "rare-earth crystals"
+  ],
+  "notes": "Software in this repository is licensed under the MIT License (third-party upstream txie-93/cgcnn MIT License preserved in 03_cgcnn_controls/cgcnn_patched/LICENSE). The companion Zenodo data archive (zenodo_archive_v1.zip) is licensed under Creative Commons Attribution 4.0 International (CC-BY-4.0), attributing upstream CC BY 4.0 sources: QMOF (Rosen et al., Matter 2021), Materials Project / Matbench mp_gap v0.1 (Jain et al. 2013; Dunn et al., npj Comput. Mater. 2020), NIST JARVIS-DFT 3D 2021-08-18 (DOI: 10.6084/m9.figshare.6815699.v9), and the 2021 NIST/ALIGNN Figshare OQMD snapshot oqmd_without_cfid v1 (DOI: 10.6084/m9.figshare.14206169.v1)."
+}

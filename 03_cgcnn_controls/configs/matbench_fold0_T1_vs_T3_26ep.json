@@ -1,0 +1,59 @@
+{
+  "schema": "cgcnn_control_experiment_config_v1",
+  "suite_id": "matbench_fold0_T1_vs_T3_26ep",
+  "protocol": "amendment_032",
+  "preregistration_commit_sha1": "89a07c12536f0c38ba0a0e85e65087c069c809c1",
+  "governance_status": "Exploratory (prior full-snapshot mp_gap label exposure in amendment_029 disclosed)",
+  "upstream_cgcnn_commit_sha1": "f42ab233c4ee0c416879d6bc2d22a264418413ad",
+  "dataset": {
+    "name": "Matbench matbench_v0.1_mp_gap official fold 0",
+    "upstream_matbench_commit_sha1": "2d69448adcdad77c074ffb87619e17ac14366f39",
+    "official_folds_git_blob_sha1": "ca9d0d157b31cadb7d99ba7c404cd96cfa09cad9",
+    "matbench_mp_gap_json_gz_sha256": "58b65746bd88329986ed66031a2ac1369c7c522f7bc9f9081528e07097c2c057",
+    "total_structures": 106113,
+    "official_train_fold_size": 84890,
+    "inner_split_sha256_salt": "CGC01-am032-inner-v1",
+    "inner_fitting_size": 80646,
+    "inner_val_size": 4244,
+    "official_test_fold_size": 21223,
+    "test_inference_rule": "strictly_after_all_6_checkpoints_sealed"
+  },
+  "architecture": {
+    "n_conv": 3,
+    "atom_fea_len": 64,
+    "h_fea_len": 128,
+    "n_h": 1,
+    "max_num_nbr": 12,
+    "radius_angstrom": 8.0
+  },
+  "optimization": {
+    "loss": "MSELoss_on_standardized_train_targets",
+    "normalizer_sample_size": 500,
+    "optimizer": "SGD",
+    "lr": 0.01,
+    "momentum": 0.9,
+    "weight_decay": 0.0,
+    "batch_size": 256,
+    "epochs": 26,
+    "lr_milestones": [20],
+    "lr_gamma": 0.1,
+    "updates_per_epoch": 316,
+    "total_gradient_updates": 8216,
+    "checkpoint_selection": "min_inner_val_mae"
+  },
+  "seeds": [17, 43, 101],
+  "arms": {
+    "T1": {
+      "feature_table": "../01_feature_degeneracy/feature_tables/T1_cgcnn_upstream_92d.json",
+      "sha256": "cb90bd2257dbf8cfc4e6b2b6d4348d4616e8e9680f1339b1461137032e0f1894",
+      "input_dim": 92,
+      "trainable_parameters": 80833
+    },
+    "T3": {
+      "feature_table": "../01_feature_degeneracy/feature_tables/T3_esnet_70d.json",
+      "sha256": "36f5b30ea50565eaea5ab56a6554eae602ed871efdd89d3fd67a756441f9e114",
+      "input_dim": 70,
+      "trainable_parameters": 79425
+    }
+  }
+}

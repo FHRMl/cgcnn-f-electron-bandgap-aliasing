@@ -1,0 +1,45 @@
+{
+  "schema": "jarvis_alignn_evaluation_config_v1",
+  "suite_id": "jarvis_alignn_optb88vdw_eval",
+  "protocol": "amendment_033",
+  "preregistration_commit_sha1": "4450f33ecf7ff0ef29ef03b7e800a378def814d5",
+  "train_fold_archive_commit_sha1": "f8f7dbadec23b76a7ad74a7af364cc92691008f8",
+  "dataset": {
+    "name": "NIST JARVIS-DFT 3D 2021-08-18 (Figshare v9)",
+    "doi": "10.6084/m9.figshare.6815699.v9",
+    "archive_file": "jdft_3d-8-18-2021.json.zip",
+    "archive_sha256": "03e5af365067117d97c73b83fc74b86f79cdba4cc592b346f5aa2209a24c3925",
+    "target_key": "optb88vdw_bandgap",
+    "total_valid_entries": 55723,
+    "split_seed": 123,
+    "train_entries": 44578,
+    "val_entries_unread": 5572,
+    "test_entries": 5572,
+    "truncation_unassigned_entries": 1
+  },
+  "pretrained_model": {
+    "name": "jv_optb88vdw_bandgap_alignn",
+    "alignn_commit_sha1": "5d616626c6e006c074ae5bef4e7469c4d53d13bc",
+    "package_zip_sha256": "6692dbb300a8284cfeb92dfe033e11eee899e2a6ce07cdef4c0b10663967c879",
+    "checkpoint_member": "jv_optb88vdw_bandgap_alignn/checkpoint_300.pt",
+    "checkpoint_300_sha256": "519920ea4e68b06d4d6f9d184843ad5711055ab2c7eee62fde633d5971bf2df2",
+    "atomic_feature_table": "jarvis/core/atom_init.json (92D T1 identical)"
+  },
+  "evaluation_rules": {
+    "primary_stratum": "single_metal_ion_with_positive_reference_gap_y_gt_0",
+    "decidability_gate": {
+      "min_n_materials": 30,
+      "min_k_reduced_formula_clusters": 20
+    },
+    "cluster_bootstrap_draws": 10000,
+    "cluster_bootstrap_seed": 20261113,
+    "target_hypotheses": {
+      "Ce": "positive_bias_and_ci95_lo_gt_0",
+      "La": "negative_bias_and_ci95_hi_lt_0",
+      "Ho": "ci95_covers_0",
+      "Er": "ci95_covers_0",
+      "Gd": "unpredicted_train_n_lt_30",
+      "Sm": "unpredicted_partner_gd_train_n_lt_30"
+    }
+  }
+}

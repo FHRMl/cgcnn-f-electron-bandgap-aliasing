@@ -1,0 +1,152 @@
+{
+  "schema": "cgc_jcim_preregistration_provenance_v1",
+  "packaging_note": "All six preregistered protocol documents are archived byte-for-byte from their frozen preregistration commits in the laboratory Git repository (verifiable via both SHA-256 and standard Git blob SHA-1 = git hash-object). Raw ancestor trees of the internal multi-project laboratory monorepo are intentionally withheld from the public .git object store to prevent exposing held-out QMOF test_D target labels and third-party copyrighted reference PDFs.",
+  "commits": [
+    {
+      "short_sha1": "08728e0",
+      "commit_sha1": "08728e05c0ab9ffec3f34495b71e0966ea27b117",
+      "commit_timestamp_iso8601": "2026-11-21T01:10:25+08:00",
+      "commit_subject": "D-082/D-083: execute amendment_029 external bandgap DB coverage & 3-layer aliasing stats",
+      "manuscript_and_si_citations": "SI Tables S9a, S9b R01",
+      "archived_protocol_file": "preregistrations/amendment_029_external_db_bandgap_aliasing_stats.md",
+      "protocol_git_blob_sha1": "3316beeac2c64c7c0d88aef743523d4f19e87fbb",
+      "protocol_sha256": "a8f4a554db9c46f015fe1d6364613a8736a863f416dd61eadff03a426b9f95ce"
+    },
+    {
+      "short_sha1": "9e582f8",
+      "commit_sha1": "9e582f8656b9953bd9d54e5a45b22f78d24f216e",
+      "commit_timestamp_iso8601": "2026-11-22T00:37:55+08:00",
+      "commit_subject": "D-085 Freeze amendment 030 three-arm CGCNN comparison and archive Fig. S8",
+      "manuscript_and_si_citations": "Main Text P17; SI Tables S4b, S9a, S9b R02",
+      "archived_protocol_file": "preregistrations/amendment_030_vanilla_cgcnn_3arm_dev_3seed.md",
+      "protocol_git_blob_sha1": "1f3734711a6a614e5d60f34f5b3971d09db1aa11",
+      "protocol_sha256": "fb1dd40669a49392651ec5f2642555fed0b34c6aba6a9b98cce771c766c20ecd"
+    },
+    {
+      "short_sha1": "3332fc4",
+      "commit_sha1": "3332fc4b36fada8d626108d4102c8d40ac80a733",
+      "commit_timestamp_iso8601": "2026-11-22T00:40:23+08:00",
+      "commit_subject": "Record amendment 030 GPU launch and first epoch",
+      "manuscript_and_si_citations": "SI Table S4b R03 (amendment_030 GPU launch receipt)",
+      "archived_protocol_file": null,
+      "protocol_git_blob_sha1": null,
+      "protocol_sha256": null
+    },
+    {
+      "short_sha1": "e657ede",
+      "commit_sha1": "e657eded1a8c2cf201c7cd5473003c0030a1e06d",
+      "commit_timestamp_iso8601": "2026-11-22T23:12:02+08:00",
+      "commit_subject": "Preregister paired CGCNN identity and learning-curve experiments",
+      "manuscript_and_si_citations": "Main Text P17; SI Tables S6a, S9a, S9b R03",
+      "archived_protocol_file": "preregistrations/amendment_031_identity_learning_curve.md",
+      "protocol_git_blob_sha1": "f00d0bda723ebf3f0be892c0b140bb0a632c1669",
+      "protocol_sha256": "8f5ca4a91da68d14342adc232f24be40e914a829289d5254fbd34adca6c27dde"
+    },
+    {
+      "short_sha1": "e0ba597",
+      "commit_sha1": "e0ba59790fa183bf49aff451a1370efd89189db7",
+      "commit_timestamp_iso8601": "2026-11-23T00:20:15+08:00",
+      "commit_subject": "Freeze revised two-epoch resource tests and separate formal launch",
+      "manuscript_and_si_citations": "SI Section S9; SI Table S9b R03",
+      "archived_protocol_file": "preregistrations/amendment_031_resource_addendum.md",
+      "protocol_git_blob_sha1": "6f872c320e0f81632571b264b4ebba6fd3f6cdea",
+      "protocol_sha256": "a8bd4511c3d4601ea2b5b921f187c2197f42054408d066304c08516335d557b2"
+    },
+    {
+      "short_sha1": "f8f7dba",
+      "commit_sha1": "f8f7dbadec23b76a7ad74a7af364cc92691008f8",
+      "commit_timestamp_iso8601": "2026-11-23T00:24:33+08:00",
+      "commit_subject": "Archive and independently reproduce official JARVIS train-fold predictions",
+      "manuscript_and_si_citations": "SI Table S9b R04 (JARVIS train-fold inference archive)",
+      "archived_protocol_file": null,
+      "protocol_git_blob_sha1": null,
+      "protocol_sha256": null
+    },
+    {
+      "short_sha1": "89a07c1",
+      "commit_sha1": "89a07c12536f0c38ba0a0e85e65087c069c809c1",
+      "commit_timestamp_iso8601": "2026-11-23T00:27:31+08:00",
+      "commit_subject": "Preregister exploratory Matbench fold zero and pin replacement runner",
+      "manuscript_and_si_citations": "Main Text P17; SI Tables S9a, S9b R05, S11b",
+      "archived_protocol_file": "preregistrations/amendment_032_matbench_fold0.md",
+      "protocol_git_blob_sha1": "41a2bd961b9f8d991bb222216a359c75799e10ba",
+      "protocol_sha256": "20c344e13532c42f7bf53069d850c93fa29733bccbb872fa66aca36aa926894d"
+    },
+    {
+      "short_sha1": "4450f33",
+      "commit_sha1": "4450f33ecf7ff0ef29ef03b7e800a378def814d5",
+      "commit_timestamp_iso8601": "2026-11-23T12:16:17+08:00",
+      "commit_subject": "Preregister amendment 033 before JARVIS test inspection",
+      "manuscript_and_si_citations": "Main Text P17; SI Section S8; SI Tables S9a, S9b R06",
+      "archived_protocol_file": "preregistrations/amendment_033_jarvis_testfold.md",
+      "protocol_git_blob_sha1": "681b269708fc04f1593dd7624567aad08fec5f33",
+      "protocol_sha256": "218ca0585896c06e29e1a2ad20dbf6f9c73604845d61626253fe2b7dba20c71a"
+    },
+    {
+      "short_sha1": "85ba88a",
+      "commit_sha1": "85ba88a9fcd200b329a5fe9dcdd633d58a6e0980",
+      "commit_timestamp_iso8601": "2026-11-23T12:48:33+08:00",
+      "commit_subject": "Report preregistered JARVIS test-fold bias and power limits",
+      "manuscript_and_si_citations": "SI Table S9b R06 (JARVIS test-fold power & bias report)",
+      "archived_protocol_file": null,
+      "protocol_git_blob_sha1": null,
+      "protocol_sha256": null
+    }
+  ],
+  "protocol_blobs": [
+    {
+      "archived_file": "preregistrations/amendment_029_external_db_bandgap_aliasing_stats.md",
+      "frozen_at_commit_sha1": "08728e05c0ab9ffec3f34495b71e0966ea27b117",
+      "original_monorepo_path": "plan/amendment_029_external_db_bandgap_aliasing_stats.md",
+      "bytes": 8277,
+      "git_blob_sha1": "3316beeac2c64c7c0d88aef743523d4f19e87fbb",
+      "sha256": "a8f4a554db9c46f015fe1d6364613a8736a863f416dd61eadff03a426b9f95ce",
+      "description": "External 4-database 3-layer band-gap divergence diagnostic protocol (SI Section S2, Tables S2b-S2f, S9a, S9b R01)"
+    },
+    {
+      "archived_file": "preregistrations/amendment_030_vanilla_cgcnn_3arm_dev_3seed.md",
+      "frozen_at_commit_sha1": "9e582f8656b9953bd9d54e5a45b22f78d24f216e",
+      "original_monorepo_path": "plan/amendment_030_vanilla_cgcnn_3arm_dev_3seed.md",
+      "bytes": 9868,
+      "git_blob_sha1": "1f3734711a6a614e5d60f34f5b3971d09db1aa11",
+      "sha256": "fb1dd40669a49392651ec5f2642555fed0b34c6aba6a9b98cce771c766c20ecd",
+      "description": "QMOF 3-table CGCNN (T1 vs. T2 vs. T3) 130-epoch 3-seed preregistration (Main Text Data Availability, SI Section S4, Tables S4a-S4b, S9a, S9b R02)"
+    },
+    {
+      "archived_file": "preregistrations/amendment_031_identity_learning_curve.md",
+      "frozen_at_commit_sha1": "e657eded1a8c2cf201c7cd5473003c0030a1e06d",
+      "original_monorepo_path": "plan/amendment_031_identity_learning_curve.md",
+      "bytes": 4733,
+      "git_blob_sha1": "f00d0bda723ebf3f0be892c0b140bb0a632c1669",
+      "sha256": "8f5ca4a91da68d14342adc232f24be40e914a829289d5254fbd34adca6c27dde",
+      "description": "QMOF 96D matched-capacity binary identity control (B1 vs. B2) & nested 10%-100% data-scaling preregistration (Main Text Data Availability, SI Sections S6-S7, Tables S6a-S7b, S9a, S9b R03)"
+    },
+    {
+      "archived_file": "preregistrations/amendment_031_resource_addendum.md",
+      "frozen_at_commit_sha1": "e0ba59790fa183bf49aff451a1370efd89189db7",
+      "original_monorepo_path": "plan/amendment_031_resource_addendum.md",
+      "bytes": 2881,
+      "git_blob_sha1": "6f872c320e0f81632571b264b4ebba6fd3f6cdea",
+      "sha256": "a8bd4511c3d4601ea2b5b921f187c2197f42054408d066304c08516335d557b2",
+      "description": "Two-epoch GPU concurrency equivalence addendum prior to formal amendment_031 cloud launch (SI Section S9, Table S9b R03)"
+    },
+    {
+      "archived_file": "preregistrations/amendment_032_matbench_fold0.md",
+      "frozen_at_commit_sha1": "89a07c12536f0c38ba0a0e85e65087c069c809c1",
+      "original_monorepo_path": "plan/amendment_032_matbench_fold0.md",
+      "bytes": 6203,
+      "git_blob_sha1": "41a2bd961b9f8d991bb222216a359c75799e10ba",
+      "sha256": "20c344e13532c42f7bf53069d850c93fa29733bccbb872fa66aca36aa926894d",
+      "description": "Matbench mp_gap fold 0 paired CGCNN (T1 vs. T3, 26 epochs, 3 seeds) preregistration (Main Text Data Availability, SI Section S11, Tables S9a, S9b R05, S11a-S11b)"
+    },
+    {
+      "archived_file": "preregistrations/amendment_033_jarvis_testfold.md",
+      "frozen_at_commit_sha1": "4450f33ecf7ff0ef29ef03b7e800a378def814d5",
+      "original_monorepo_path": "plan/amendment_033_jarvis_testfold.md",
+      "bytes": 8770,
+      "git_blob_sha1": "681b269708fc04f1593dd7624567aad08fec5f33",
+      "sha256": "218ca0585896c06e29e1a2ad20dbf6f9c73604845d61626253fe2b7dba20c71a",
+      "description": "JARVIS-DFT 3D OptB88vdW 10% held-out test-fold pretrained ALIGNN evaluation preregistration (Main Text Data Availability, SI Section S8, Tables S8a-S8b, S9a, S9b R06)"
+    }
+  ]
+}

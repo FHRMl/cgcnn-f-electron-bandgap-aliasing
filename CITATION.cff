@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this software or diagnostic workflow, please cite our paper and repository."
+title: "When Degenerate Atomic Features Meet Divergent DFT Treatment of f Electrons: Hidden Band-Gap Errors in Crystal Graph Neural Networks"
+type: software
+license: MIT
+version: 1.0.0
+date-released: "2026-12-17"
+repository-code: "https://github.com/FHRMl/cgcnn-f-electron-bandgap-aliasing"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25296949"
+    description: "Companion Zenodo dataset archive (CC BY 4.0)"
+authors:
+  - given-names: Yi
+    family-names: Yuan
+    orcid: "https://orcid.org/0009-0006-2004-6454"
+    affiliation: "State Key Laboratory of Coordination Chemistry, School of Chemistry, Nanjing University, Nanjing 210023, P. R. China"
+  - given-names: Wen-Lin
+    family-names: Luo
+    orcid: "https://orcid.org/0009-0004-1980-3142"
+    affiliation: "State Key Laboratory of Coordination Chemistry, School of Chemistry, Nanjing University, Nanjing 210023, P. R. China"
+  - given-names: Cheng-Hui
+    family-names: Li
+    orcid: "https://orcid.org/0000-0001-8982-5938"
+    affiliation: "State Key Laboratory of Coordination Chemistry, School of Chemistry, Nanjing University, Nanjing 210023, P. R. China"
+keywords:
+  - graph neural networks
+  - element-level atomic features
+  - DFT conventions
+  - pseudopotentials
+  - band gap
+  - rare-earth crystals
+preferred-citation:
+  type: article
+  title: "When Degenerate Atomic Features Meet Divergent DFT Treatment of f Electrons: Hidden Band-Gap Errors in Crystal Graph Neural Networks"
+  journal: "Journal of Chemical Information and Modeling"
+  year: 2026
+  authors:
+    - given-names: Yi
+      family-names: Yuan
+      orcid: "https://orcid.org/0009-0006-2004-6454"
+      affiliation: "State Key Laboratory of Coordination Chemistry, School of Chemistry, Nanjing University, Nanjing 210023, P. R. China"
+    - given-names: Wen-Lin
+      family-names: Luo
+      orcid: "https://orcid.org/0009-0004-1980-3142"
+      affiliation: "State Key Laboratory of Coordination Chemistry, School of Chemistry, Nanjing University, Nanjing 210023, P. R. China"
+    - given-names: Cheng-Hui
+      family-names: Li
+      orcid: "https://orcid.org/0000-0001-8982-5938"
+      affiliation: "State Key Laboratory of Coordination Chemistry, School of Chemistry, Nanjing University, Nanjing 210023, P. R. China"

@@ -1,0 +1,65 @@
+{
+  "schema": "cgcnn_control_experiment_config_v1",
+  "suite_id": "qmof_3table_T1_T2_T3_130ep",
+  "protocol": "amendment_030",
+  "preregistration_commit_sha1": "9e582f8656b9953bd9d54e5a45b22f78d24f216e",
+  "upstream_cgcnn_commit_sha1": "f42ab233c4ee0c416879d6bc2d22a264418413ad",
+  "dataset": {
+    "name": "QMOF (qmof_expanded_20261108_v1 Group-D development split)",
+    "train_split": "train_D",
+    "val_split": "val_D",
+    "train_size": 16238,
+    "val_size": 2030,
+    "test_size": 0,
+    "held_out_test_d_excluded": true,
+    "group_d_clusters_total": 13901,
+    "group_d_clusters_train": 11111,
+    "group_d_clusters_val": 1395
+  },
+  "architecture": {
+    "n_conv": 3,
+    "atom_fea_len": 64,
+    "h_fea_len": 128,
+    "n_h": 1,
+    "max_num_nbr": 12,
+    "radius_angstrom": 8.0,
+    "gaussian_dmin": 0.0,
+    "gaussian_step": 0.2
+  },
+  "optimization": {
+    "loss": "MSELoss_on_standardized_train_targets",
+    "normalizer_sample_size": 500,
+    "optimizer": "SGD",
+    "lr": 0.01,
+    "momentum": 0.9,
+    "weight_decay": 0.0,
+    "batch_size": 256,
+    "epochs": 130,
+    "lr_milestones": [100],
+    "lr_gamma": 0.1,
+    "updates_per_epoch": 64,
+    "total_gradient_updates": 8320,
+    "checkpoint_selection": "min_val_D_mae"
+  },
+  "seeds": [17, 43, 101],
+  "arms": {
+    "T1": {
+      "feature_table": "../01_feature_degeneracy/feature_tables/T1_cgcnn_92d.json",
+      "sha256": "aab9b30f300e1b871b560ef2a715c4356880349293b222b4a14608ff872c80fe",
+      "input_dim": 92,
+      "trainable_parameters": 80833
+    },
+    "T2": {
+      "feature_table": "../01_feature_degeneracy/feature_tables/T2_qmof_72d.json",
+      "sha256": "8296c435934fc45073e22d01af2d4a43b58298f0df8b90ee5d4e37800eab7a80",
+      "input_dim": 72,
+      "trainable_parameters": 79553
+    },
+    "T3": {
+      "feature_table": "../01_feature_degeneracy/feature_tables/T3_esnet_70d.json",
+      "sha256": "36f5b30ea50565eaea5ab56a6554eae602ed871efdd89d3fd67a756441f9e114",
+      "input_dim": 70,
+      "trainable_parameters": 79425
+    }
+  }
+}

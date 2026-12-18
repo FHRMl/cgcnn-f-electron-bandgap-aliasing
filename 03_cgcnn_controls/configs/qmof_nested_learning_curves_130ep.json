@@ -1,0 +1,55 @@
+{
+  "schema": "cgcnn_control_experiment_config_v1",
+  "suite_id": "qmof_nested_learning_curves_130ep",
+  "protocol": "amendment_031_part_B",
+  "preregistration_commit_sha1": "e657eded1a8c2cf201c7cd5473003c0030a1e06d",
+  "resource_addendum_commit_sha1": "e0ba59790fa183bf49aff451a1370efd89189db7",
+  "upstream_cgcnn_commit_sha1": "f42ab233c4ee0c416879d6bc2d22a264418413ad",
+  "dataset": {
+    "name": "QMOF nested whole-cluster (group_D) training subsets + fixed 2,030 val_D",
+    "val_size": 2030,
+    "test_size": 0,
+    "held_out_test_d_excluded": true,
+    "fractions_pct": [10, 25, 50, 100],
+    "train_sizes_by_fraction_and_seed": {
+      "10": {"17": 1624, "43": 1624, "101": 1624},
+      "25": {"17": 4060, "43": 4060, "101": 4060},
+      "50": {"17": 8118, "43": 8119, "101": 8119},
+      "100": {"17": 16238, "43": 16238, "101": 16238}
+    },
+    "ce_train_counts_by_fraction_and_seed": {
+      "10": {"17": 1, "43": 2, "101": 0},
+      "25": {"17": 2, "43": 2, "101": 2},
+      "50": {"17": 9, "43": 8, "101": 4},
+      "100": {"17": 13, "43": 13, "101": 13}
+    }
+  },
+  "optimization": {
+    "loss": "MSELoss_on_standardized_train_targets",
+    "normalizer_sample_size": 500,
+    "optimizer": "SGD",
+    "lr": 0.01,
+    "momentum": 0.9,
+    "weight_decay": 0.0,
+    "batch_size": 256,
+    "epochs": 130,
+    "lr_milestones": [100],
+    "lr_gamma": 0.1,
+    "checkpoint_selection": "min_val_D_mae"
+  },
+  "seeds": [17, 43, 101],
+  "arms": {
+    "T1": {
+      "feature_table": "../01_feature_degeneracy/feature_tables/T1_cgcnn_upstream_92d.json",
+      "sha256": "cb90bd2257dbf8cfc4e6b2b6d4348d4616e8e9680f1339b1461137032e0f1894",
+      "input_dim": 92,
+      "trainable_parameters": 80833
+    },
+    "T3": {
+      "feature_table": "../01_feature_degeneracy/feature_tables/T3_esnet_70d.json",
+      "sha256": "36f5b30ea50565eaea5ab56a6554eae602ed871efdd89d3fd67a756441f9e114",
+      "input_dim": 70,
+      "trainable_parameters": 79425
+    }
+  }
+}

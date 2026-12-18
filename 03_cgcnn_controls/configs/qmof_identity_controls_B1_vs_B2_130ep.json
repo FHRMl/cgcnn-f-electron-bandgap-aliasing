@@ -1,0 +1,57 @@
+{
+  "schema": "cgcnn_control_experiment_config_v1",
+  "suite_id": "qmof_identity_controls_B1_vs_B2_130ep",
+  "protocol": "amendment_031_part_A",
+  "preregistration_commit_sha1": "e657eded1a8c2cf201c7cd5473003c0030a1e06d",
+  "resource_addendum_commit_sha1": "e0ba59790fa183bf49aff451a1370efd89189db7",
+  "upstream_cgcnn_commit_sha1": "f42ab233c4ee0c416879d6bc2d22a264418413ad",
+  "dataset": {
+    "name": "QMOF (qmof_expanded_20261108_v1 Group-D development split)",
+    "train_size": 16238,
+    "val_size": 2030,
+    "test_size": 0,
+    "held_out_test_d_excluded": true,
+    "ce_train_count": 13,
+    "ce_val_count": 3
+  },
+  "architecture": {
+    "n_conv": 3,
+    "atom_fea_len": 64,
+    "h_fea_len": 128,
+    "n_h": 1,
+    "input_dim": 96,
+    "trainable_parameters": 81089
+  },
+  "optimization": {
+    "loss": "MSELoss_on_standardized_train_targets",
+    "normalizer_sample_size": 500,
+    "optimizer": "SGD",
+    "lr": 0.01,
+    "momentum": 0.9,
+    "weight_decay": 0.0,
+    "batch_size": 256,
+    "epochs": 130,
+    "lr_milestones": [100],
+    "lr_gamma": 0.1,
+    "checkpoint_selection": "min_val_D_mae"
+  },
+  "seeds": [17, 43, 101],
+  "arms": {
+    "B1": {
+      "description": "T1 (92D) + 4-bit unsigned binary code on 14 T1-degenerate elements",
+      "coded_elements_z": [57, 58, 62, 64, 67, 68, 90, 93, 95, 96, 97, 98, 99, 100],
+      "feature_table": "../01_feature_degeneracy/feature_tables/B1_identity_96d.json",
+      "sha256": "4a284adec2fe95c9cec2c073a5872634aa513e1a27701d4a95d73cae2f5fe22a",
+      "input_dim": 96,
+      "trainable_parameters": 81089
+    },
+    "B2": {
+      "description": "T1 (92D) + 4-bit unsigned binary code on 14 greedy frequency-matched non-colliding elements",
+      "coded_elements_z": [59, 60, 61, 65, 66, 69, 71, 89, 91, 92, 94, 101, 102, 103],
+      "feature_table": "../01_feature_degeneracy/feature_tables/B2_null_control_96d.json",
+      "sha256": "4dc54420988384d7780869855875fe61e3ba6d3dbdeb61a607d71e09ad7a5354",
+      "input_dim": 96,
+      "trainable_parameters": 81089
+    }
+  }
+}
